@@ -1,5 +1,3 @@
-# Contributing to PARTS
-
 Contributions are welcome.
 
 ---
