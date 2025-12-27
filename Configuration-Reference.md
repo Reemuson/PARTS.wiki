@@ -1,5 +1,3 @@
-# Configuration Reference
-
 PARTS is configured using a JSON file.
 
 ---
