@@ -5,7 +5,7 @@ PARTS generates PDF label sheets from a JSON configuration file.
 ## Running PARTS
 
 ```bash
-python main.py path/to/config.json
+python main.py /config/example_config.json
 ```
 
 The output PDF will be written to the default output directory `/out` named after the config file name with a timestamp.
