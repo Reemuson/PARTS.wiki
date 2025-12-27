@@ -1,5 +1,3 @@
-# Installation
-
 This page describes how to install PARTS and its dependencies.
 
 ---
