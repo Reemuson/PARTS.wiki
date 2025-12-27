@@ -158,4 +158,4 @@ If an unknown subtype is provided, PARTS falls back to an NPN BJT symbol.
 - Aliases are provided for convenience but should be standardised where possible
 - Package identifiers are resolved independently of subtype
 
-For physical package support, see the **Supported Packages** page.
+For physical package support, see the **[Supported Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages)** page.
