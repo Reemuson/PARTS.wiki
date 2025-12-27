@@ -1,5 +1,3 @@
-# Supported Packages
-
 This page tracks JEDEC-standardised packages implemented in PARTS.
 
 Checked items are implemented.
