@@ -1,5 +1,3 @@
-# Command-Line Interface
-
 PARTS is invoked from the command line and operates on a JSON configuration
 file describing the label sheet to generate.
 
