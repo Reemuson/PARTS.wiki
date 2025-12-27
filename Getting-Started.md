@@ -36,4 +36,4 @@ PARTS/
 
 ---
 
-Continue to **Installation** to set up your environment.
+Continue to **[Installation](https://github.com/Reemuson/PARTS/wiki/Installation)** to set up your environment.
