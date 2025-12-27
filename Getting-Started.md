@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks through generating your first label sheet with PARTS.
 
 ---
