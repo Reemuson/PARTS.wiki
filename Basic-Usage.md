@@ -1,5 +1,3 @@
-# Basic Usage
-
 PARTS generates PDF label sheets from a JSON configuration file.
 
 ---
