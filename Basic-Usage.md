@@ -10,7 +10,7 @@ python main.py /config/example_config.json
 
 The output PDF will be written to the default output directory `/out` named after the config file name with a timestamp.
 
-For more information on the command line interface see the **[here](https://github.com/Reemuson/PARTS/Command-Line-Interface)**.
+For more information on the command line interface see the **[here](https://github.com/Reemuson/PARTS/wiki/Command-Line-Interface)**.
 
 ---
 
