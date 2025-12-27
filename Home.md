@@ -27,7 +27,7 @@ It is not an inventory management system or CAD tool.
 - **[Getting Started](https://github.com/Reemuson/PARTS/wiki/Getting-Started)** — quick overview and first run
 - **[Installation](https://github.com/Reemuson/PARTS/wiki/Installation)** — environment setup and dependencies
 - **[Basic Usage](https://github.com/Reemuson/PARTS/wiki/Basic-Usage)** — generating label sheets
-- **[Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration)** — JSON schema and fields
+- **[Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference)** — JSON schema and fields
 - **[Command Line Interface](https://github.com/Reemuson/PARTS/wiki/Command-Line-Interface)** — CLI usage
 - **[Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components)** — device families and capabilities
 - **[Supported Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages)** — device package coverage
