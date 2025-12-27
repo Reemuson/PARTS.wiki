@@ -39,4 +39,5 @@ Run:
 python main.py --help
 ```
 
+Continue to **[Basic Usage](https://github.com/Reemuson/PARTS/wiki/Basic-Usage)** to understand what to do next.
 ---
