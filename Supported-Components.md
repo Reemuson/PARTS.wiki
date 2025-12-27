@@ -1,5 +1,3 @@
-# Supported Components and JSON Schema
-
 This page documents the supported component types in PARTS and the exact JSON
 fields used to define them.
 
