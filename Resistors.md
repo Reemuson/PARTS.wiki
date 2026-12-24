@@ -61,7 +61,7 @@ Sizes run from 01005 to 2512, plus three MELF sizes. Metric names such as `2012M
 
 ## Pots and trimmers
 
-Use `potentiometer`, `trimmer_potentiometer`, `preset`, `variable` and so on for the right symbol:
+Set `subtype` to `potentiometer`, `trimmer_potentiometer`, `trimmer`, `trimmer_resistor`, `preset`, `variable`, `adjustable` or `rheostat` to get the matching symbol:
 
 ```json
 {

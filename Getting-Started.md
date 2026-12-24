@@ -1,4 +1,4 @@
-You need Python 3.10 or newer and a copy of the repository. If you would rather not install anything, use the [Label Designer](https://github.com/Reemuson/PARTS/wiki/Label-Designer).
+You need Python 3.10 or newer, and Git to fetch the repository. If you would rather not install anything, use the [Label Designer](https://github.com/Reemuson/PARTS/wiki/Label-Designer).
 
 ## Install
 
@@ -82,7 +82,7 @@ Save this as `my-parts.json`:
 }
 ```
 
-Then:
+Change `layout` if you have [different labels](https://github.com/Reemuson/PARTS/wiki/Layouts-and-Printing). Then:
 
 ```bash
 python main.py my-parts.json --output my-parts.pdf
@@ -98,4 +98,8 @@ Print it at 100 %, on plain paper first. [Layouts and Printing](https://github.c
 - [Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference) explains each part of the file.
 - [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components) links to the page for each family.
 
-Your editor can help as well. Add `"$schema": "https://raw.githubusercontent.com/Reemuson/PARTS/main/schema/parts-job-v1.schema.json"` at the top of the job, and VS Code and others will complete field names and mark mistakes as you type.
+Your editor can help as well. Put this line straight after the opening `{`, and VS Code and others will complete field names and mark mistakes as you type:
+
+```text
+"$schema": "https://raw.githubusercontent.com/Reemuson/PARTS/main/schema/parts-job-v1.schema.json",
+```

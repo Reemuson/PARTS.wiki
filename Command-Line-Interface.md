@@ -1,3 +1,5 @@
+Once PARTS is [installed](https://github.com/Reemuson/PARTS/wiki/Getting-Started), one command turns a job file into a PDF:
+
 ```bash
 python main.py my-parts.json --output drawer.pdf
 ```

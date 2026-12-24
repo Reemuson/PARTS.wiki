@@ -16,7 +16,7 @@ An error names the label and the field. Counting starts at zero, so `labels[0]` 
 | `Additional properties are not allowed ('value_ohms' was unexpected)` | A misspelt field, or a job from v0.1. See [below](https://github.com/Reemuson/PARTS/wiki/Troubleshooting#my-old-job-no-longer-works) |
 | `does not apply to subtype mosfet` | The value belongs to another kind of device, or the subtype is wrong |
 | `'473' decodes to 4.7E+4 Ω, not 4700.0 Ω` | The SMD marking and the resistance disagree |
-| `unknown kind 'valve'; use 'vacuum_tube'` | As it says |
+| `unknown kind 'valve'; use 'vacuum_tube'` | Change the `kind` to `vacuum_tube` |
 | `Unsupported component family (labels[0].kind: integrated_circuit)` | Integrated circuits are not supported yet |
 
 ## Warnings
@@ -58,7 +58,7 @@ v0.6.0 is source-available under the [PolyForm Shield License 1.0.0](https://git
 You did not give a tolerance. PARTS does not make one up.
 
 **Why are there no letters on the leads of my transistor?**
-Add a `pinout`. PARTS does not guess that either.
+Add a `pinout`.
 
 **Does the Designer upload my parts list?**
 No. The job is processed in your browser.
@@ -67,6 +67,6 @@ No. The job is processed in your browser.
 Not from a job file. [Ask for it](https://github.com/Reemuson/PARTS/wiki/Contributing) with the maker's code and dimensions.
 
 **Do the ratings come from a datasheet?**
-They come from you, or from the maker's sheet named in a tube preset. Check the datasheet before you design with them.
+They come from you, or from the maker's sheet named in a tube preset.
 
 Still stuck? [Open an issue](https://github.com/Reemuson/PARTS/issues) with the job file and the full message, or ask in [Discussions](https://github.com/Reemuson/PARTS/discussions).

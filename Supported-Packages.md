@@ -10,7 +10,7 @@ The drawing should match the part in your hand, so packages go by their proper n
 }
 ```
 
-![Drawings of 24 packages, from DO-204-AL and SOT-23 to TO-247, capacitors, a 5 mm LED and the BPW34](https://raw.githubusercontent.com/wiki/Reemuson/PARTS/images/packages.png)
+![Drawings of 24 packages: diode, transistor and chip outlines, capacitor bodies, a 5 mm LED and the BPW34 photodiode](https://raw.githubusercontent.com/wiki/Reemuson/PARTS/images/packages.png)
 
 ## By family
 

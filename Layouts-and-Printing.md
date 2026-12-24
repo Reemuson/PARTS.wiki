@@ -1,11 +1,11 @@
-PARTS supports four label sheets.
+PARTS supports four label sheets. A job file calls this the `layout`; the Designer calls it **Sheet format**.
 
 | Layout | Paper | Labels | Label size | Good for |
 | --- | --- | --- | --- | --- |
 | `AVERY_L7144` | A4 | 65 (5 × 13) | 38.1 × 21.2 mm | Small drawers, resistors |
 | `AVERY_L7157` | A4 | 33 (3 × 11) | 64.0 × 24.3 mm | Most parts |
 | `EJ_RANGE_24` | A4 | 24 (3 × 8) | 63.5 × 33.9 mm | Tubes, anything with a lot to say |
-| `AVERY_5260` | US Letter | 30 (3 × 10) | 66.7 × 25.4 mm | US label stock |
+| `AVERY_5260` | US Letter | 30 (3 × 10) | 66.7 × 25.4 mm | Most parts, on US Letter |
 
 The same label scales to suit each one:
 
@@ -19,11 +19,11 @@ A crowded label has its text reduced a little to fit, and you get a warning when
 2. Set the paper size to match the layout: A4 or US Letter.
 3. Print on plain paper first, hold it against the label sheet in front of a light and check the corners.
 
-Turn on `draw_outlines` for the test print. Every label gets an outline, which makes any drift easy to see. Turn it off for the real sheet unless you like the look.
+Turn on outlines for the test print: `draw_outlines` in a job file, or **Print an outline around every label** in the Designer. Every label gets an outline, which makes any drift easy to see. Turn them off for the real sheet unless you like the look.
 
 ## Calibration sheets
 
-For a proper check, PARTS can make a test page for every layout:
+For a proper check, the [Python version](https://github.com/Reemuson/PARTS/wiki/Getting-Started) can make a test page for every layout:
 
 ```bash
 python -m tools.generate_calibration_sheets --output out/calibration
@@ -38,7 +38,7 @@ Each cell has an outline and its row and column number. The first cell also has 
 | The error grows across the page | Wrong label stock, or slight scaling |
 | It changes from sheet to sheet | The printer is feeding unevenly |
 
-[Print commissioning](https://github.com/Reemuson/PARTS/blob/main/docs/commissioning.md) has the full procedure.
+The [print setup guide](https://github.com/Reemuson/PARTS/blob/main/docs/commissioning.md) has the full procedure.
 
 ## Using a part-used sheet
 

@@ -6,7 +6,7 @@
 - [Layouts and Printing](https://github.com/Reemuson/PARTS/wiki/Layouts-and-Printing)
 
 **Components**
-- [Overview](https://github.com/Reemuson/PARTS/wiki/Supported-Components)
+- [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components)
 - [Resistors](https://github.com/Reemuson/PARTS/wiki/Resistors)
 - [Capacitors](https://github.com/Reemuson/PARTS/wiki/Capacitors)
 - [Diodes and LEDs](https://github.com/Reemuson/PARTS/wiki/Diodes-and-LEDs)

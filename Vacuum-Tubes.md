@@ -1,12 +1,12 @@
-Valves, tubes, bottles. New in v0.6.0, PARTS draws the symbol and the base, with every pin named. No more counting around a B9A socket with a data book open.
+Valves, tubes, bottles. As of v0.6.0, PARTS draws the symbol and the base with every pin named. No more counting around a B9A socket with a data book open.
 
 ![Nine tube labels: ECC83, EL84, GZ34, 300B, EM84, 0A2, 2D21, ZM1020 and 6CM5](https://raw.githubusercontent.com/wiki/Reemuson/PARTS/images/tubes.png)
 
-Bases are drawn **from below**, the way you see them when you are soldering the socket. Heater pins are ochre, and hollow pins have no electrode for you to use.
+Bases are drawn **from below**, the way you see them when you are soldering the socket. Heater pins are ochre, and hollow pins are `ic` or `nc`: leave them alone.
 
 ## Start with a preset
 
-There are 40, each with its pinout and ratings copied from a maker's data sheet:
+There are 40, each with its pinout and ratings copied from a maker's datasheet:
 
 | Type | Presets |
 | --- | --- |

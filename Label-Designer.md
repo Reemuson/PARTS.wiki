@@ -8,7 +8,7 @@ The [Label Designer](https://tools.ryandynamics.com.au/tools/parts-labels/) is P
 2. Select **Add component** and search for a type, package or tube number. Choose a result, select **Configure**, fill in the values, then **Add to job**.
 3. Set the quantity of each entry in the table.
 4. Select **Generate** to draw the sheet. The button reads **Update** after that. Select a label, or **Inspect**, to see it large.
-5. Select **Download PDF** and print it at 100 %.
+5. Select **Download PDF** and print it at 100 %, on plain paper first. [Layouts and Printing](https://github.com/Reemuson/PARTS/wiki/Layouts-and-Printing) shows how to check that it lines up.
 
 The first preview downloads the renderer, about 9 MB. After that your browser has it cached.
 

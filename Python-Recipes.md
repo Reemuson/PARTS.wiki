@@ -1,4 +1,4 @@
-The command line is a thin layer over a small Python API. Run these from the repository folder, with the [environment set up](https://github.com/Reemuson/PARTS/wiki/Getting-Started).
+The command line is a thin layer over a small Python API. Save each script in the repository folder and run it from there, with the [environment set up](https://github.com/Reemuson/PARTS/wiki/Getting-Started).
 
 ## A drawer of resistors
 

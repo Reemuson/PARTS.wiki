@@ -31,6 +31,7 @@ Integrated circuits are not supported yet.
 
 ## When you need the details
 
+- [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components) and [Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages): everything it can draw
 - [Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference): the job file, units, packages and pinouts
 - [Layouts and Printing](https://github.com/Reemuson/PARTS/wiki/Layouts-and-Printing): label stock, and getting it to line up
 - [Troubleshooting](https://github.com/Reemuson/PARTS/wiki/Troubleshooting): error messages and common questions

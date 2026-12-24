@@ -14,7 +14,7 @@ A job is one JSON file: a title, a label sheet and a list of labels.
 }
 ```
 
-| Field | |
+| Field | Meaning |
 | --- | --- |
 | `schema_version` | Always `1`. Required |
 | `title` | Required. Used for the default file name |
@@ -45,7 +45,7 @@ There is no quantity field. For five of the same label, list it five times, or l
 }
 ```
 
-| Field | |
+| Field | Meaning |
 | --- | --- |
 | `kind`, `subtype` | What the part is. See [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components) |
 | `part_number` | The title of the label. Resistors and capacitors use their value instead |
@@ -102,7 +102,7 @@ Fasteners have [dimension overrides](https://github.com/Reemuson/PARTS/wiki/Fast
 
 ## Pinouts
 
-Pinouts vary between makers, even for the same package, so a transistor's leads are only named when you give them. Check the datasheet of the part you have.
+Pinouts vary between makers, even for the same package, so a transistor's leads are only named when you give them.
 
 - Transistors: `b` `c` `e`, `g` `d` `s`, `g` `c` `e`, or `mt1` `mt2` `g`
 - Diodes: `A` and `K`. Two-lead diodes default to 1 = A, 2 = K

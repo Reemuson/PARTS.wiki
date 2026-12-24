@@ -36,9 +36,9 @@ The small code under the drawing (`104K` here) is worked out from the capacitanc
 | `CAP-RADIAL` | `body_diameter_mm`, `body_height_mm`, `lead_pitch_mm` |
 | `CAP-AXIAL` | `body_length_mm`, `body_diameter_mm` |
 | `CAP-DISC` | `body_diameter_mm`, `lead_pitch_mm` |
-| `CAP-BEAD`, `CAP-BOX` | |
-| `0402` … `2512` | |
-| `TANT-A` to `TANT-D` | The usual names for the EIA tantalum cases |
+| `CAP-BEAD` | `body_length_mm`, `body_width_mm`, `lead_pitch_mm` |
+| `CAP-BOX` | `body_length_mm`, `body_height_mm`, `body_width_mm`, `lead_pitch_mm` |
+| `0402` … `2512`, `TANT-A` … `TANT-D` | None, the name fixes the size |
 
 Set the size when it is how you tell your capacitors apart. A 6.3 × 11 mm electrolytic looks different from a squat one, and the size and lead pitch print on the label as well.
 
