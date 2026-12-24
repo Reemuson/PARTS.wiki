@@ -11,7 +11,7 @@ You do not need to write code to help. A photo of a label that came out wrong, o
 
 Wrong data matters most. If a pinout, code or drawing is wrong, please say so, and link the datasheet that shows it.
 
-Ideas and questions are welcome in [Discussions](https://github.com/Reemuson/PARTS/discussions).
+Ideas and questions are welcome as [issues](https://github.com/Reemuson/PARTS/issues).
 
 ## New packages
 

@@ -69,4 +69,4 @@ Not from a job file. [Ask for it](https://github.com/Reemuson/PARTS/wiki/Contrib
 **Do the ratings come from a datasheet?**
 They come from you, or from the maker's sheet named in a tube preset.
 
-Still stuck? [Open an issue](https://github.com/Reemuson/PARTS/issues) with the job file and the full message, or ask in [Discussions](https://github.com/Reemuson/PARTS/discussions).
+Still stuck? [Open an issue](https://github.com/Reemuson/PARTS/issues) with the job file and the full message.
