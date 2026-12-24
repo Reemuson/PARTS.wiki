@@ -1,12 +1,17 @@
 # PARTS — Package And Reference Tagging System
 
-If you have ever pulled a part from a drawer and wondered "what exactly is this?", PARTS is for you.
+PARTS is a Python-based labelling engine for electronic components and fasteners. It generates PDF label sheets with electrical symbols, package drawings and key specifications, for electronics labs, workshops and makerspaces.
 
-Most label tools only print text. PARTS prints meaning: the schematic symbol, a drawing of the real package with its pins named, and the few ratings you need before you reach for the datasheet. You describe the parts, and it lays them out on ordinary label sheets as a PDF.
+Most label tools only print text. PARTS prints meaning:
+
+- Electrical symbols that match the device type
+- Package drawings that match the real component, with the pins named
+- Key electrical limits at a glance
+- The same format for every part in the drawer
 
 ![Nine PARTS labels: a 4.7 kΩ resistor with its colour bands, an electrolytic capacitor, a 1N4148, a red LED, a BC547, an IRLZ44N, ECC83 and EL84 tubes and an M4 socket cap screw](https://raw.githubusercontent.com/wiki/Reemuson/PARTS/images/labels-mixed.png)
 
-## Pick a way in
+## Ways to use PARTS
 
 | You want to… | Use |
 | --- | --- |
@@ -29,7 +34,7 @@ Both use the same engine and the same JSON job file, so you can start in the Des
 
 Integrated circuits are not supported yet.
 
-## When you need the details
+## Reference
 
 - [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components) and [Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages): everything it can draw
 - [Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference): the job file, units, packages and pinouts
@@ -37,6 +42,6 @@ Integrated circuits are not supported yet.
 - [Troubleshooting](https://github.com/Reemuson/PARTS/wiki/Troubleshooting): error messages and common questions
 - [Contributing](https://github.com/Reemuson/PARTS/wiki/Contributing): bugs, ideas, new packages
 
-PARTS is not an inventory system or a CAD tool. It labels the drawer; what you keep in it is up to you.
+PARTS is not an inventory management system or CAD tool.
 
 This wiki covers PARTS v0.6.0 and Label Designer 0.3.0. See the [changelog](https://github.com/Reemuson/PARTS/blob/main/CHANGELOG.md) for what is new.
