@@ -55,7 +55,7 @@ Inch lengths can be fractions: `"1/2 in"` or `"1 1/4 in"`.
 
 | Field | Values |
 | --- | --- |
-| `property_class` | Metric: `8.8`, `10.9`, `12.9`, `A2-70`, and `45H` for set screws |
+| `property_class` | Metric screws and bolts: `8.8`, `10.9`, `12.9`, `A2-70`. Set screws: `45H`, `A2-21H`. Nuts: `8`, `A2-70`, or `04`, `A2-035` for thin ones |
 | `grade` | Inch: `SAE J429 Grade 5` and similar |
 | `hardness_class` | Washers: `200 HV`, `300 HV` |
 | `material` | `steel`, `alloy_steel`, `stainless_a2`, `stainless_a4`, `brass`, `nylon` |
@@ -65,7 +65,7 @@ The finish sets the colour of the drawing. A class that does not belong with the
 
 ## Standards
 
-`standard` is optional. Give one and PARTS uses that standard's dimensions for the drawing and prints its number:
+`standard` is optional. Give one and PARTS prints its number and draws to representative dimensions from it. DIN 912, DIN 934, DIN 985 and ISO 7380 only cover a few small coarse sizes; other sizes keep the number and get the generic drawing.
 
 | Type | Standards |
 | --- | --- |

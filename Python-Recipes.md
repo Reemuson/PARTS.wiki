@@ -67,7 +67,7 @@ if report.ok:
         pdf.write(parts.render_job_pdf(job))
 ```
 
-`validate_job` reports every problem at once, which beats fixing a long spreadsheet one error at a time.
+`validate_job` reports every label that fails, which beats fixing a long spreadsheet one error at a time.
 
 ## Your tubes, from presets
 

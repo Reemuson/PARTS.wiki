@@ -48,7 +48,7 @@ There is no quantity field. For five of the same label, list it five times, or l
 | Field | Meaning |
 | --- | --- |
 | `kind`, `subtype` | What the part is. See [Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components) |
-| `part_number` | The title of the label. Resistors and capacitors use their value instead |
+| `part_number` | The title of the label. A resistor or capacitor without one is titled by its value |
 | `package` | Always an object with an `id`. See [Supported Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages) |
 | `pinout` | Pin number to terminal name |
 | `spec` | The values to print |
@@ -73,6 +73,11 @@ Write a value as a string, with a number and a unit:
 | Wavelength | `nm` |
 | Luminous intensity | `mcd` |
 | Temperature | `°C` |
+| Temperature coefficient | `ppm/°C` `ppm/K` |
+| Transconductance | `µS` `mS` `S` `mA/V` |
+| Charge | `nC` `µC` `mC` |
+| Energy | `µJ` `mJ` `J` |
+| Angle | `°` |
 | Tolerance | `%`, or an absolute value such as `0.5 pF` |
 
 If µ is awkward to type, `uF`, `uA` and `us` work. A range has two dots: `"-40 °C..+105 °C"`.
@@ -102,10 +107,10 @@ Fasteners have [dimension overrides](https://github.com/Reemuson/PARTS/wiki/Fast
 
 ## Pinouts
 
-Pinouts vary between makers, even for the same package, so a transistor's leads are only named when you give them.
+Pinouts vary between makers, even for the same package, so a transistor's leads are only named when you give them. A `pinout` needs a `package` to go with it.
 
 - Transistors: `b` `c` `e`, `g` `d` `s`, `g` `c` `e`, or `mt1` `mt2` `g`
-- Diodes: `A` and `K`. Two-lead diodes default to 1 = A, 2 = K
+- Diodes: `A` and `K`. Axial, MELF and two-lead SMD diodes default to 1 = A, 2 = K
 - Shared pins: `K1/A2`
 - TO-204-AA (TO-3): pins `1` and `2`, and `case`
 

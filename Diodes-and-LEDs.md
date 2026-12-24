@@ -12,17 +12,19 @@
 
 Every diode needs a `part_number`. For the package, `DO-41` works as another name for `DO-204-AL`, but DO-35 (the 1N4148) has to be entered as `DO-204-AH`.
 
-`material` sets the look of an axial body: leave it out for black epoxy, or use `glass`, `blue` or `metallic`.
+`material` sets the look of an axial body: leave it out for the usual finish (glass for `DO-204-AH`, black epoxy for `DO-204-AL`), or use `glass`, `blue` or `metallic`.
 
 ## Useful fields
 
 | Subtype | Fields |
 | --- | --- |
-| `rectifier`, `signal`, `schottky`, `fast_recovery` | `reverse_voltage`, `forward_current`, `forward_voltage`, `reverse_recovery_time` |
+| `rectifier`, `signal`, `fast_recovery` | `reverse_voltage`, `forward_current`, `forward_voltage`, `reverse_recovery_time` |
+| `schottky` | `reverse_voltage`, `forward_current`, `forward_voltage` |
 | `zener` | `zener_voltage`, `zener_test_current`, `power_dissipation` |
 | `tvs` | `directionality`, `stand_off_voltage`, `breakdown_voltage`, `clamp_voltage`, `peak_current`, `peak_power` |
 | `varactor` | `minimum_capacitance`, `maximum_capacitance`, `reverse_voltage` |
-| `led`, `photodiode` | See below |
+| `photodiode` | `reverse_voltage`, `wavelength`, `viewing_angle`, `power_dissipation`, `minimum_capacitance`, `maximum_capacitance`, `test_voltage` |
+| `led` | See [LEDs](https://github.com/Reemuson/PARTS/wiki/Diodes-and-LEDs#leds) |
 
 `directionality` is `unidirectional` or `bidirectional`, and changes the symbol.
 
@@ -41,7 +43,7 @@ Give the pinout and the junction type:
 }
 ```
 
-Two-lead diodes do not need a pinout: pin 1 is the anode and pin 2 the cathode unless you say otherwise.
+Axial, MELF and two-lead SMD diodes do not need a pinout: pin 1 is the anode and pin 2 the cathode unless you say otherwise. For an LED or a `TO-220-AC` diode, give one if you want the leads named.
 
 ## LEDs
 

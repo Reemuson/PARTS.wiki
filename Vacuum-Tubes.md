@@ -12,9 +12,9 @@ There are 40, each with its pinout and ratings copied from a maker's datasheet:
 | --- | --- |
 | Double triodes | `ecc81` `ecc82` `ecc83` `6sn7gta` |
 | Power and output | `300b` `el34` `el84` `6l6gc` `6v6gta` `6f6g` `kt66` `6cm5` |
-| Small pentodes | `ef86` `6ak5` `6u7g` `1t4` |
+| Small pentodes | `ef86` `6ak5` `6u7g` `1t4` `5636` |
 | Triode, directly heated | `26` |
-| Mixed sections | `ecl82` `ech81` `6bl8` `6am8` `5636` |
+| Mixed sections | `ecl82` `ech81` `6bl8` `6am8` |
 | Rectifiers and diodes | `ez81` `gz34` `5y3gt` `eaa91` `6al5` `6h6` |
 | Tuning indicators | `em34` `em80` `em84` `em87` |
 | Regulators and references | `0a2` `0b2` `0d3` `85a2` |

@@ -27,7 +27,7 @@ The small code under the drawing (`104K` here) is worked out from the capacitanc
 | `film`, `mica`, `paper` | As named |
 | `electrolytic`, `tantalum`, `polymer`, `supercapacitor` | As named, with the polarised symbol |
 | `variable`, `trimmer` | Tuning and trimmer capacitors |
-| `standard` | Anything else |
+| `standard` | Prints as Ceramic |
 
 ## Bodies
 
@@ -40,7 +40,7 @@ The small code under the drawing (`104K` here) is worked out from the capacitanc
 | `CAP-BOX` | `body_length_mm`, `body_height_mm`, `body_width_mm`, `lead_pitch_mm` |
 | `0402` … `2512`, `TANT-A` … `TANT-D` | None, the name fixes the size |
 
-Set the size when it is how you tell your capacitors apart. A 6.3 × 11 mm electrolytic looks different from a squat one, and the size and lead pitch print on the label as well.
+Set the size when it is how you tell your capacitors apart. A 6.3 × 11 mm electrolytic looks different from a squat one, and a radial can also has its size and lead pitch printed on the label. Discs, beads and boxes print the pitch.
 
 ```json
 {

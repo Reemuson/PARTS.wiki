@@ -50,6 +50,6 @@ These do not, so use the id:
 | TO-39, TO-18 | `TO-205-AD`, `TO-206-AA` |
 | TO-126 | `TO-225-AA` |
 
-If your package is not here, leave `package` out. You still get the symbol and the ratings. Then [ask for it](https://github.com/Reemuson/PARTS/wiki/Contributing#new-packages).
+If your package is not here, leave out `package`, and `pinout` with it. You still get the symbol and the ratings. Then [ask for it](https://github.com/Reemuson/PARTS/wiki/Contributing#new-packages).
 
 A package has to suit the part: a BJT in `LED-5MM` is an error. Tube bases are listed under [Vacuum Tubes](https://github.com/Reemuson/PARTS/wiki/Vacuum-Tubes#bases).
