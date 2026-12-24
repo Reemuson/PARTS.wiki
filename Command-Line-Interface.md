@@ -1,103 +1,47 @@
-PARTS is invoked from the command line and operates on a JSON configuration
-file describing the label sheet to generate.
+```bash
+python main.py my-parts.json --output drawer.pdf
+```
 
----
+| Option | What it does |
+| --- | --- |
+| `my-parts.json` or `--config my-parts.json` | The job to print |
+| `--output drawer.pdf` | Where to write the PDF. The name must end in `.pdf` |
+| `--compat` | Accept a job written for v0.5.0: some errors become warnings |
+| `--json` | Report the result as JSON, for scripts |
+| `--quiet` | Print errors only |
 
-## Basic Invocation
+Without `--output`, the PDF goes to `out/labels/<date>_<title>.pdf` under the folder you run it from.
 
-The simplest form is:
+The whole job is checked before anything is written. If it has an error, no PDF is made and an existing file of that name is left alone. Errors name the label and field, counting from zero:
 
-    python main.py <config.json>
+```text
+ERROR[3]: Invalid schema-v1 configuration (labels[0].spec.resistance: unit category must be resistance)
+```
 
-Example:
+[Troubleshooting](https://github.com/Reemuson/PARTS/wiki/Troubleshooting) goes through the common ones.
 
-    python main.py ./src/config/leds_config.json
+## In a script
 
----
+`--json` prints one line, and the exit code is zero only when the PDF was written:
 
-## Configuration File Selection
+```json
+{"ok": true, "result": {"labels_rendered": 3, "pages_rendered": 1, "output_path": "drawer.pdf", "warnings": []}}
+```
 
-PARTS accepts the configuration file in two ways.
+To render every job in a folder with PowerShell:
 
-Positional argument:
+```powershell
+Get-ChildItem jobs/*.json | ForEach-Object { python main.py $_ --output "out/$($_.BaseName).pdf" }
+```
 
-    python main.py <config.json>
+or with a Unix shell:
 
-Explicit flag:
+```bash
+for job in jobs/*.json; do python main.py "$job" --output "out/$(basename "$job" .json).pdf"; done
+```
 
-    python main.py --config <config.json>
+For anything more involved, call the [Python API](https://github.com/Reemuson/PARTS/wiki/Python-Recipes) instead.
 
-If both are provided, --config takes precedence.
+## Jobs from v0.5.0
 
----
-
-## Output Control
-
-Specify output path:
-
-    python main.py <config.json> --output ./out/labels.pdf
-
-If --output is not provided, PARTS generates a default output path:
-
-    ./out/<timestamp>_<title>.pdf
-
----
-
-## Verbosity and Output Control
-
-Quiet mode suppresses all non-error output:
-
-    python main.py <config.json> --quiet
-
-Verbose mode enables additional diagnostic output:
-
-    python main.py <config.json> --verbose
-
----
-
-## Machine-Readable Output
-
-Emit machine-readable status output:
-
-    python main.py <config.json> --json
-
-This mode is intended for scripting and automation.
-
----
-
-## Full Option Summary
-
-| Argument                      |  Description |
-| ----------------------------- | --------------------------------------------- |
-| `<config>`                    | Path to job configuration JSON (positional) |
-| `--config <path>`             | Path to job configuration JSON (overrides positional) |
-| `--output <path>`             | Output PDF path |
-| `--quiet`                     | Suppress non-error output |
-| `--verbose`                   | Enable extra diagnostic output |
-| `--json`                      | Emit machine-readable JSON status |
-
----
-
-## Examples
-
-    python main.py ./src/config/leds_config.json
-    python main.py --config ./src/config/leds_config.json
-    python main.py ./cfg.json --output ./out/labels.pdf
-    python main.py ./cfg.json --json
-
----
-
-## Error Handling
-
-If no configuration file is provided, PARTS exits with a usage error:
-
-    Missing config path
-    Provide <config.json> or --config <config.json>
-
----
-
-## Notes
-
-- Exactly one configuration file is required
-- PARTS does not prompt interactively
-- All errors are reported to stderr
+v0.6.0 is stricter. A value in the wrong unit, a field that belongs to another device or a package that does not suit the part is now an error. `--compat` prints the old job and lists those findings as warnings, so you can fix them when it suits you.

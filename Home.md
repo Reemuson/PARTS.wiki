@@ -1,43 +1,41 @@
 # PARTS — Package And Reference Tagging System
 
-Welcome to the PARTS documentation.
+If you have ever pulled a part from a drawer and wondered "what exactly is this?", PARTS is for you.
 
-PARTS is a Python-based labelling engine for electronic components.
-It generates PDF labels containing accurate electrical symbols,
-package drawings and key specifications.
+Most label tools only print text. PARTS prints meaning: the schematic symbol, a drawing of the real package with its pins named, and the few ratings you need before you reach for the datasheet. You describe the parts, and it lays them out on ordinary label sheets as a PDF.
 
-This wiki documents how to install, configure and extend PARTS.
+![Nine PARTS labels: a 4.7 kΩ resistor with its colour bands, an electrolytic capacitor, a 1N4148, a red LED, a BC547, an IRLZ44N, ECC83 and EL84 tubes and an M4 socket cap screw](https://raw.githubusercontent.com/wiki/Reemuson/PARTS/images/labels-mixed.png)
 
----
+## Pick a way in
 
-## Who This Is For
+| You want to… | Use |
+| --- | --- |
+| Make a sheet of labels in the browser | [Label Designer](https://github.com/Reemuson/PARTS/wiki/Label-Designer): nothing to install |
+| Run jobs from files, or keep them in Git | [Getting Started](https://github.com/Reemuson/PARTS/wiki/Getting-Started) with Python |
+| Turn a parts spreadsheet into labels | [Python Recipes](https://github.com/Reemuson/PARTS/wiki/Python-Recipes) |
 
-PARTS is intended for:
-- Electronics engineers
-- Technicians and lab managers
-- Makers with large component inventories
-- Anyone who values correct component identification
+Both use the same engine and the same JSON job file, so you can start in the Designer and move to Python later, or the other way around.
 
-It is not an inventory management system or CAD tool.
+## What it labels
 
----
+| Family | Covers |
+| --- | --- |
+| [Resistors](https://github.com/Reemuson/PARTS/wiki/Resistors) | Colour bands, SMD codes, potentiometers and trimmers |
+| [Capacitors](https://github.com/Reemuson/PARTS/wiki/Capacitors) | Ceramic, film, electrolytic, tantalum, supercapacitors, variables |
+| [Diodes and LEDs](https://github.com/Reemuson/PARTS/wiki/Diodes-and-LEDs) | Rectifier, signal, Schottky, Zener, TVS, varactor, photodiode, dual diodes, LEDs in their own colour |
+| [Transistors and Thyristors](https://github.com/Reemuson/PARTS/wiki/Transistors-and-Thyristors) | BJT, Darlington, MOSFET, JFET, IGBT, SCR, TRIAC |
+| [Vacuum Tubes](https://github.com/Reemuson/PARTS/wiki/Vacuum-Tubes) | Symbols, base pinouts and 40 ready-made presets |
+| [Fasteners](https://github.com/Reemuson/PARTS/wiki/Fasteners) | Metric and inch screws, bolts, nuts, set screws and washers |
 
-## Documentation Overview
+Integrated circuits are not supported yet.
 
-- **[Getting Started](https://github.com/Reemuson/PARTS/wiki/Getting-Started)** — quick overview and first run
-- **[Installation](https://github.com/Reemuson/PARTS/wiki/Installation)** — environment setup and dependencies
-- **[Basic Usage](https://github.com/Reemuson/PARTS/wiki/Basic-Usage)** — generating label sheets
-- **[Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference)** — JSON schema and fields
-- **[Command Line Interface](https://github.com/Reemuson/PARTS/wiki/Command-Line-Interface)** — CLI usage
-- **[Supported Components](https://github.com/Reemuson/PARTS/wiki/Supported-Components)** — device families and capabilities
-- **[Supported Packages](https://github.com/Reemuson/PARTS/wiki/Supported-Packages)** — device package coverage
-- **[Contributing](https://github.com/Reemuson/PARTS/wiki/Contributing)** — development and extension guidelines
+## When you need the details
 
----
+- [Configuration Reference](https://github.com/Reemuson/PARTS/wiki/Configuration-Reference): the job file, units, packages and pinouts
+- [Layouts and Printing](https://github.com/Reemuson/PARTS/wiki/Layouts-and-Printing): label stock, and getting it to line up
+- [Troubleshooting](https://github.com/Reemuson/PARTS/wiki/Troubleshooting): error messages and common questions
+- [Contributing](https://github.com/Reemuson/PARTS/wiki/Contributing): bugs, ideas, new packages
 
-## Project Status
+PARTS is not an inventory system or a CAD tool. It labels the drawer; what you keep in it is up to you.
 
-PARTS is currently in **pre-release**.
-The API and configuration schema may change.
-
-See the GitHub releases page for version history.
+This wiki covers PARTS v0.6.0 and Label Designer 0.3.0. See the [changelog](https://github.com/Reemuson/PARTS/blob/main/CHANGELOG.md) for what is new.
