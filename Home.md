@@ -44,4 +44,4 @@ Integrated circuits are not supported yet.
 
 PARTS is not an inventory management system or CAD tool.
 
-This wiki covers PARTS v0.6.0 and Label Designer 0.3.0. See the [changelog](https://github.com/Reemuson/PARTS/blob/main/CHANGELOG.md) for what is new.
+This wiki covers PARTS v0.6.1 and Label Designer 0.3.1. See the [changelog](https://github.com/Reemuson/PARTS/blob/main/CHANGELOG.md) for what is new.

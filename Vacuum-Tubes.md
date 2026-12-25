@@ -98,6 +98,8 @@ The symbol is drawn from that pinout. Tie `g3` to the cathode, as here, and the 
 | `OCTAL` | 8, with a spigot |
 | `UX4` `UX5` `UX6` `UX7` | Pre-octal 4 to 7-pin |
 | `MAGNOVAL` `DECAL` `DUODECAR` | 9, 10 and 12-pin |
+| `B8A` | Rimlock, turned by the nib on the side of the envelope |
+| `NEO-EIGHTAR`, `DUODECAL` | Neo Eightar and duodecal |
 | `B13B` | 13-pin nixie base |
 | `E8-10` | Subminiature, 8 flying leads |
 
@@ -120,7 +122,7 @@ It matters. A design-centre 300 V already allows for ordinary supply variation; 
 
 | `illustration` | You get |
 | --- | --- |
-| `auto` | Symbol and base if they fit, otherwise the base. The default |
+| `auto` | Symbol and base if they fit, otherwise the base, otherwise a list of pins. The default |
 | `symbol_base`, `symbol`, `base` | Exactly that, or an error if it does not fit |
 | `text_only` | A list of pins |
 

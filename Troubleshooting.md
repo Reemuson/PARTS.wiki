@@ -32,6 +32,8 @@ The PDF is still made. Look at the label and decide.
 
 ## My old job no longer works
 
+From v0.6.0, with a package `TANT-A` to `TANT-D`: the error names the EIA size to use instead. The Label Designer replaces it when you open the job.
+
 From v0.5.0: run it with `--compat`, which turns the new checks into warnings.
 
 From v0.1, with fields such as `value_ohms`, `vr` or `"package": "DO-35@glass"`: the format has changed and the job needs rewriting. For example:
@@ -44,7 +46,7 @@ From v0.1, with fields such as `value_ohms`, `vr` or `"package": "DO-35@glass"`:
 
 ## A tube label will not fit
 
-`E_ILLUSTRATION_UNFIT` means the drawing and the required values do not fit on that label. Use `AVERY_L7157` or `EJ_RANGE_24`, or set `"on_unfit": "text_only"`. See [Choosing the drawing](https://github.com/Reemuson/PARTS/wiki/Vacuum-Tubes#choosing-the-drawing).
+`E_ILLUSTRATION_UNFIT` means the drawing you chose and the required values do not fit on that label. Use `AVERY_L7157` or `EJ_RANGE_24`, set `"on_unfit": "text_only"`, or leave `illustration` out. See [Choosing the drawing](https://github.com/Reemuson/PARTS/wiki/Vacuum-Tubes#choosing-the-drawing).
 
 ## Questions
 
@@ -52,7 +54,7 @@ From v0.1, with fields such as `value_ohms`, `vr` or `"package": "DO-35@glass"`:
 Yes, printed or as files. The [README](https://github.com/Reemuson/PARTS/blob/main/README.md#generated-output-and-branding) has the exact terms.
 
 **Is PARTS open source?**
-v0.6.0 is source-available under the [PolyForm Shield License 1.0.0](https://github.com/Reemuson/PARTS/blob/main/LICENSE). You can read it, use it and change it, but not use it to compete with it. Versions up to v0.4.0 were released under the MIT licence and stay that way.
+v0.6.1 is source-available under the [PolyForm Shield License 1.0.0](https://github.com/Reemuson/PARTS/blob/main/LICENSE). You can read it, use it and change it, but not use it to compete with it. Versions up to v0.4.0 were released under the MIT licence and stay that way.
 
 **Why is there no tolerance band on my resistor?**
 You did not give a tolerance. PARTS does not make one up.

@@ -10,7 +10,7 @@
 }
 ```
 
-Every diode needs a `part_number`. For the package, `DO-41` works as another name for `DO-204-AL`, but DO-35 (the 1N4148) has to be entered as `DO-204-AH`.
+Every diode needs a `part_number`. For the package, `DO-41` works as another name for `DO-204-AL`, and `DO-35` (the 1N4148) for `DO-204-AH`.
 
 `material` sets the look of an axial body: leave it out for the usual finish (glass for `DO-204-AH`, black epoxy for `DO-204-AL`), or use `glass`, `blue` or `metallic`.
 
